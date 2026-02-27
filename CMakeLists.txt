@@ -18,6 +18,8 @@ target_include_directories(slaythespire PUBLIC include)
 target_include_directories(slaythespire PUBLIC json/single_include)
 target_include_directories(slaythespire PUBLIC bindings)
 
+install(TARGETS slaythespire LIBRARY DESTINATION .)
+
 
 add_executable(main apps/main.cpp ${sts_lightspeed_SOURCES})
 target_link_directories(main PRIVATE json::nlohmann_json)
